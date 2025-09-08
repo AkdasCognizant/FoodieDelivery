@@ -1,0 +1,65 @@
+<div class="login-wrapper row ">
+    
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()" class="login-form col-md-4 offset-md-1">
+    <div>
+      
+    <div class="mb-3">
+    <h4>
+      <label class="form-label text-center mb-4">LogIn Options</label>
+    </h4>
+  <li class="dropdown">
+  <a
+    class=" dropdown-toggle btn btn-primary"
+    href="#"
+    id="userLoginDropdown"
+    role="button"
+    data-bs-toggle="dropdown"
+    aria-expanded="false"
+  >
+    Login as
+  </a>
+  <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="userLoginDropdown">
+    <li><a class="dropdown-item" routerLink="/customerLogin">Customer Login</a></li>
+    <li><a class="dropdown-item" routerLink="/restaurantLogin">Restaurant Login</a></li>
+    <li><a class="dropdown-item" routerLink="/agentLogin">Agent Login</a></li>
+  </ul>
+</li>
+
+  </div>
+       
+    </div>
+    
+
+    <label>Email</label>
+    <input type="email" formControlName="email" />
+    <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched">
+      <small style="color: red;">Email is required and must be valid.</small>
+    </div>
+
+    <label>Password</label>
+    <input type="password" formControlName="password" />
+    <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched">
+      <small style="color: red;">Password must be at least 6 characters.</small>
+    </div>
+
+<button type="submit" [disabled]="!loginForm.get('role')?.value">LogIn</button>
+    <div class="form-links">
+      <a routerLink="/customerforgot-password">Forgot Password?</a>
+      <span> | </span>
+      <a routerLink="/commonSignup">Sign Up</a>
+    </div>
+  </form>
+</div>
+
+
+
+
+
+
+
+
+
+
+<!-- //////////////////////////////////////////////////////////////////////////////////////////////////////// -->
+
+

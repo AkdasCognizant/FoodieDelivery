@@ -1,0 +1,54 @@
+<div class="signup-wrapper row justify-content-center">
+  <form [formGroup]="signupForm" (ngSubmit)="onSubmit()" class="col-md-5 p-4 rounded shadow bg-light">
+    <h4 class="text-center mb-4">Restaurant Signup</h4>
+
+    <!-- Name -->
+    <label>Name</label>
+    <input type="text" formControlName="name" class="form-control mb-2" />
+    <div *ngIf="submitted && f['name'].invalid" class="text-danger">
+      Name is required.
+    </div>
+
+    <!-- Email -->
+    <label>Email</label>
+    <input type="email" formControlName="email" class="form-control mb-2" />
+    <div *ngIf="submitted && f['email'].invalid" class="text-danger">
+      Enter a valid email.
+    </div>
+
+    <!-- Phone -->
+    <label>Phone</label>
+    <input type="text" formControlName="phone" class="form-control mb-2" />
+    <div *ngIf="submitted && f['phone'].invalid" class="text-danger">
+      Enter a valid 10-digit phone number.
+    </div>
+
+    <!-- Address -->
+    <label>Address</label>
+    <textarea formControlName="address" class="form-control mb-2"></textarea>
+    <div *ngIf="submitted && f['address'].invalid" class="text-danger">
+      Address is required.
+    </div>
+
+    <!-- Cuisine Type -->
+    <label>Cuisine Type</label>
+    <input type="text" formControlName="cuisineType" class="form-control mb-3" />
+    <div *ngIf="submitted && f['cuisineType'].invalid" class="text-danger">
+      Cuisine type is required.
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" class="btn btn-primary w-100">Register</button>
+
+    <div class="text-center mt-3">
+        <span class="text-muted">Already have an account?</span>
+        <a routerLink="/restaurantLogin" class="text-decoration-none fw-semibold ms-1">Log In</a>
+    </div>
+
+
+    <!-- Success Message -->
+    <div *ngIf="message" class="mt-3 text-center">
+      <p class="text-success">{{ message }}</p>
+    </div>
+  </form>
+</div>

@@ -1,0 +1,36 @@
+{
+  "customers": [
+    {
+      "id": "56e7",
+      "name": "Akdas ",
+      "password": "123456",
+      "email": "akdas@gmail.com",
+      "phone": "1234567891",
+      "address": "abc jdasjf fhsldfh gadfi"
+    },
+    {
+      "id": "86dd",
+      "name": "Aditya",
+      "password": "123456",
+      "email": "Aditya@gmail.com",
+      "phone": "9420949075",
+      "address": "abc colony coimbatore"
+    },
+    {
+      "id": "18ec",
+      "name": "akjskjas",
+      "password": "akdbkjsadkjs",
+      "email": "dkajnsdkjasndj@ndaknd",
+      "phone": "8399817479",
+      "address": "fndbfjkbf ajdhf shfokja okjs d;f"
+    },
+    {
+      "id": "fe5e",
+      "name": "adkshf",
+      "password": "123456",
+      "email": "jdkasj@gmail.com",
+      "phone": "8766817479",
+      "address": "hdkjsfhoksdjfokjd"
+    }
+  ]
+}

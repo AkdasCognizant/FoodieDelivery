@@ -1,0 +1,72 @@
+<div  class="signup-background">
+  <form [formGroup]="signupForm" (ngSubmit)="onSubmit()" class="bg-light p-4 rounded shadow w-100" style="max-width: 400px; background: transparent;">
+
+    <div class="mb-3">
+    <h4>
+      <label class="form-label text-center mb-4">Sign-Up Options</label>
+    </h4>
+    <li class="nav-item dropdown">
+        <a class="dropdown-toggle btn btn-info" href="#" id="signupDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            SignUp as
+        </a>
+        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="signupDropdown">
+            <li><a class="dropdown-item" routerLink="/customerSignup">Customer SignUp</a></li>
+            <li><a class="dropdown-item" routerLink="/resturantSignup">Restaurant SignUp</a></li>
+            <li><a class="dropdown-item" routerLink="/agentSignup">Agent SignUp</a></li>
+        </ul>
+    </li>
+
+  </div>
+
+    <!-- Form Fields -->
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" class="form-control" formControlName="name">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="email" class="form-control" formControlName="email">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <input type="password" class="form-control" formControlName="password">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Phone Number</label>
+      <input type="text" class="form-control" formControlName="phone">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Address</label>
+      <textarea class="form-control" rows="2" formControlName="address"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-info w-100">Sign Up</button>
+
+   <div class="text-center mt-3">
+      <span class="text-muted">Already have an account?</span>
+      <a [routerLink]="['/customerLogin']" class="text-decoration-none fw-semibold ms-1">Login</a>
+    </div>
+  </form>
+</div>
+
+
+
+<!-- Signup options: -->
+<!-- 
+ <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle btn btn-outline-info" href="#" id="signupDropdown" role="button"
+            data-bs-toggle="dropdown" aria-expanded="false">
+            SignUp
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="signupDropdown">
+            <li><a class="dropdown-item"  routerLink="/customerSignup">Customer SignUp</a></li>
+            <li><a class="dropdown-item" href="/restaurant-login">Restaurant SignUp</a></li>
+            <li><a class="dropdown-item" href="/agent-login">Agent SignUp</a></li>
+          </ul>
+        </li>
+      </ul> -->
